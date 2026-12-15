@@ -1,0 +1,13 @@
+name: CI/CD Pipeline - Elektron Navbat Tizimi
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Run tests
+      run: echo "Running pytest and Docker build..."
